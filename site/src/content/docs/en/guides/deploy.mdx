@@ -74,7 +74,7 @@ Both files are written together: each goes to its own temporary file and is rena
 
 ## Backups
 
-Before replacing a file, envite copies it to `.envite-backups/` inside the target directory, named `<file>.<YYYYMMDD-HHMMSS>.bak` with the local time, for example `.env.20260115-093000.bak`. The 10 most recent backups of each file are kept; older ones are deleted after a successful deploy. A new file, or a deploy with no changes, takes no backup.
+Before replacing a file, envite copies it to `.envite/backups/` inside the target directory, named `<file>.<YYYYMMDD-HHMMSS>.bak` with the local time, for example `.env.20260115-093000.bak`. The 10 most recent backups of each file are kept; older ones are deleted after a successful deploy. A new file, or a deploy with no changes, takes no backup. Backups made by earlier versions stay in `.envite-backups/`; envite no longer reads or prunes that directory, so remove it by hand once you do not need it.
 
 ## How the files are written
 
