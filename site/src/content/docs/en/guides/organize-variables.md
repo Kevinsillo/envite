@@ -49,7 +49,7 @@ The first row of **Sections**, **All sections**, lists every variable of the env
 
 On **Variables**, `n` opens **New variable**:
 
-- **Key** — shown in uppercase as you type. It must be unique in the whole environment.
+- **Key** — shown in uppercase as you type, and spaces become underscores (`_`). It must be unique in the whole environment.
 - **Section** — only when adding from **All sections**; otherwise the section of the list.
 - **Value** — masked when **Secret** is checked; `Ctrl-V` shows it while typing.
 - **Comment** — written as `# …` right above the variable in the `.env` file.
